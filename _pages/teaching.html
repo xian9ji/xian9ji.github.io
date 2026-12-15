@@ -8,7 +8,7 @@ permalink: /teaching/
 {% for course in courses reversed %}
   <section>
     <h2>{{ course.title | escape }}</h2>
-    <p>{{ course.type }} · {{ course.venue }} · {{ course.date | date: "%Y" }}</p>
+    <p>{% if course.type %}{{ course.type | escape }} · {% endif %}{% if course.venue %}{{ course.venue | escape }} · {% endif %}{% if course.term %}{{ course.term | escape }} {% endif %}{{ course.date | date: "%Y" }}</p>
     {{ course.content | markdownify }}
   </section>
 {% else %}
