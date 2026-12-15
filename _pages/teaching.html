@@ -1,12 +1,16 @@
 ---
-layout: archive
+layout: academic
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign courses = site.teaching | where_exp: "course", "course.example != true" %}
+{% for course in courses reversed %}
+  <section>
+    <h2>{{ course.title | escape }}</h2>
+    <p>{{ course.type }} · {{ course.venue }} · {{ course.date | date: "%Y" }}</p>
+    {{ course.content | markdownify }}
+  </section>
+{% else %}
+  <p>Course information will be added here.</p>
 {% endfor %}

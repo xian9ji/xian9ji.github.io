@@ -1,16 +1,17 @@
 ---
-layout: archive
+layout: academic
 title: "Publications"
 permalink: /publications/
-author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<ul class="publications">
+  {% for paper in site.publications reversed %}
+    {% unless paper.example %}
+      <li>
+        <strong>{{ paper.title | escape }}</strong>{% if paper.coauthors %}, with {{ paper.coauthors | escape }}{% endif %}.
+        {% if paper.venue %}<cite>{{ paper.venue | escape }}</cite>{% endif %}
+        {% if paper.paperurl %}[<a href="{{ paper.paperurl | escape }}" target="_blank" rel="noopener noreferrer">{% if paper.paperurl contains 'arxiv.org' %}arXiv{% else %}link{% endif %}</a>]{% endif %}
+      </li>
+    {% endunless %}
+  {% endfor %}
+</ul>

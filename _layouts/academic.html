@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ site.locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="home" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | relative_url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <div class="columns">
+    <aside aria-label="Profile">
+      <a href="{{ '/' | relative_url }}" aria-label="Home">
+        <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name | escape }}">
+      </a>
+      <div>
+        <h2>{{ site.author.name | escape }}</h2>
+        <p>{{ site.author.role }}</p>
+        <p>{{ site.author.affiliation }}</p>
+        <p><strong>Email</strong><br><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+        <div class="profiles">
+          <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+          <a href="{{ site.author.researchgate }}">ResearchGate</a>
+          <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+          <a href="{{ site.author.pubmed }}">PubMed</a>
+        </div>
+      </div>
+    </aside>
+    <main id="content">
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </main>
+  </div>
+  <footer><div>&copy; {{ site.time | date: "%Y" }} {{ site.author.name | escape }}</div></footer>
+</body>
+</html>

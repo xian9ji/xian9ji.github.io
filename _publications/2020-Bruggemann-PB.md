@@ -1,6 +1,7 @@
 ---
 title: "Variational approach to concentration dependent dielectrics with the Bruggeman model: Theory and numerics"
 collection: publications
+coauthors: Shenggao Zhou
 permalink: /publication/2020-Bruggemann-PB
 excerpt: 'This paper is about the concentration dependent dielectrics in PB theory.'
 date: 2020-1-06

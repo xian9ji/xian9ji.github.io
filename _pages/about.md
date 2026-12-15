@@ -1,4 +1,5 @@
 ---
+layout: academic
 permalink: /
 title: "About me"
 excerpt: "About me"

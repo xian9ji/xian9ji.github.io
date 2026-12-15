@@ -82,12 +82,14 @@ analytics:
 author:
   name             : "Dr. Xiang Ji"
   avatar           : "touxiang.jpg"
+  role             : "Postdoctoral Research Associate"
+  affiliation      : "Shanghai Jiao Tong University"
   bio              : "Postdoctoral research associate at Shanghai Jiaotong University, specialized in fluid dynamics and machine learning. Email: xian9ji@sjtu.edu.cn"
   location         : "Shanghai, China"
   employer         :
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=xiang+ji"
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=NBA1QicAAAAJ"
-  email            :
+  email            : "xian9ji@sjtu.edu.cn"
   researchgate     : "https://www.researchgate.net/profile/Xiang-Ji-29"
   uri              :
   bitbucket        :
