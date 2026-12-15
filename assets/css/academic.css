@@ -129,3 +129,37 @@ footer div { padding-block: 25px; }
 }
 
 .research-keywords li::marker { color: #247a8a; }
+
+.courses {
+  width: 100%;
+  margin-top: 24px;
+  border-collapse: collapse;
+  text-align: left;
+  line-height: 1.45;
+}
+
+.courses th, .courses td {
+  padding: 1em clamp(10px, 2vw, 20px);
+  vertical-align: top;
+  border-bottom: 1px solid #dce6e8;
+}
+
+.courses th {
+  padding-block: .8em;
+  background: #f2f7f8;
+  color: #316970;
+  font-size: .85em;
+  font-weight: 600;
+}
+
+.courses td:first-child {
+  width: 26%;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.courses small {
+  display: block;
+  margin-top: .3em;
+  color: #626a70;
+}
