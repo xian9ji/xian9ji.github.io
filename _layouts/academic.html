@@ -24,13 +24,17 @@
       <div>
         <h2>{{ site.author.name | escape }}</h2>
         <p>{{ site.author.role }}</p>
-        <p>{{ site.author.affiliation }}</p>
+        <p>{{ site.author.school }}<br>{{ site.author.affiliation }}</p>
         <p><strong>Email</strong><br><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+        <p><strong>Mailing address</strong><br>
+          {{ site.author.address }}<br>
+          {{ site.author.affiliation }}<br>
+          {{ site.author.street }}<br>
+          {{ site.author.location }}
+        </p>
         <div class="profiles">
           <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
           <a href="{{ site.author.researchgate }}">ResearchGate</a>
-          <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-          <a href="{{ site.author.pubmed }}">PubMed</a>
         </div>
       </div>
     </aside>

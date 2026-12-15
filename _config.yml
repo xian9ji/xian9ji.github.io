@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Xiang Ji"
 title_separator          : "-"
 name                     : &name "Dr. Xiang Ji"
-description              : &description "Postdoctoral research associate at Shanghai Jiaotong University"
+description              : &description "Lecturer at the School of Mathematics and Physics, Yancheng Institute of Technology"
 url                      : https://xian9ji.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "xian9ji/xian9ji.github.io"
@@ -40,7 +40,7 @@ staticman:
   path                   : "_data/comments/{options.slug}"
   requiredFields         : ['name', 'email', 'message']
   transforms:
-    email                : "xian9ji@sjtu.edu.cn"
+    email                : "xji@ycit.edu.cn"
   generatedFields:
     date:
       type               : "date"
@@ -82,14 +82,16 @@ analytics:
 author:
   name             : "Dr. Xiang Ji"
   avatar           : "touxiang.jpg"
-  role             : "Postdoctoral Research Associate"
-  affiliation      : "Shanghai Jiao Tong University"
-  bio              : "Postdoctoral research associate at Shanghai Jiaotong University, specialized in fluid dynamics and machine learning. Email: xian9ji@sjtu.edu.cn"
-  location         : "Shanghai, China"
+  role             : "Lecturer"
+  school           : "School of Mathematics and Physics"
+  affiliation      : "Yancheng Institute of Technology"
+  address          : "Room B514, Boxue Building"
+  street           : "1 Xiwang Middle Avenue"
+  bio              : "Lecturer at the School of Mathematics and Physics, Yancheng Institute of Technology, specialized in fluid dynamics and machine learning. Email: xji@ycit.edu.cn"
+  location         : "Yancheng, Jiangsu, China"
   employer         :
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=xiang+ji"
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=NBA1QicAAAAJ"
-  email            : "xian9ji@sjtu.edu.cn"
+  email            : "xji@ycit.edu.cn"
   researchgate     : "https://www.researchgate.net/profile/Xiang-Ji-29"
   uri              :
   bitbucket        :
@@ -98,7 +100,6 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "xian9ji"
   google_plus      :
   keybase          :
   instagram        :
