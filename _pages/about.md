@@ -24,7 +24,7 @@ Another central aspect of my research is the integration of variational principl
 - Energetic Variational Approaches
 - Multiscale and Multiphysics Modeling
 - Model Reduction
-- Lattice Boltzmann Methods
+- Lattice Boltzmann Method
 - Structure-Preserving Numerical Methods
 - Physics-Preserving Scientific Machine Learning
 - Mathematical Modeling of Energy Storage Systems
