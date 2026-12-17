@@ -21,7 +21,7 @@ Another central aspect of my research is the integration of variational principl
 
 ### Keywords
 
-- Energetic Variational Approaches
+- Energetic Variational Approach
 - Multiscale and Multiphysics Modeling
 - Model Reduction
 - Lattice Boltzmann Method
